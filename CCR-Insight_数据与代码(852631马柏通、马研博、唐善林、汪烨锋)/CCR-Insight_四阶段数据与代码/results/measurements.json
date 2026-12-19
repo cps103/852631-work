@@ -1,0 +1,15 @@
+{
+  "n_runs": 3000,
+  "p50_ms": 0.7026,
+  "p95_ms": 0.9605349999999998,
+  "p99_ms": 1.1866359999999991,
+  "mean_ms": 0.7482043666666667,
+  "throughput_per_second": 1332.7013959469618,
+  "includes": [
+    "input_validation",
+    "one_hot_encoding",
+    "predict_proba",
+    "conformal_routing",
+    "json_dict_assembly"
+  ]
+}

@@ -1,0 +1,563 @@
+{
+  "metadata": {
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "generated_at": "2026-12-17T16:16:38Z",
+    "random_seed": 42,
+    "n_rows": 67,
+    "positive_n": 36,
+    "negative_n": 31,
+    "feature_count": 14,
+    "feature_names": [
+      "Company=EQUIFAX, INC.",
+      "Company=Experian Information Solutions Inc.",
+      "Company=TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+      "Issue=Improper use of your report",
+      "Issue=Incorrect information on your report",
+      "Issue=Problem with a company's investigation into an existing problem",
+      "Sub-issue=Account information incorrect",
+      "Sub-issue=Account status incorrect",
+      "Sub-issue=Credit inquiries on your report that you don't recognize",
+      "Sub-issue=Personal information incorrect",
+      "Sub-issue=Their investigation did not fix an error on your report",
+      "Sub-issue=Was not notified of investigation status or results",
+      "has_public_response=0",
+      "has_public_response=1"
+    ]
+  },
+  "model_metrics": {
+    "selected_model": "gradient_boosting",
+    "loocv": {
+      "model": "gradient_boosting",
+      "accuracy": 0.9402985074626866,
+      "balanced_accuracy": 0.9377240143369175,
+      "f1": 0.9459459459459459,
+      "precision": 0.9210526315789473,
+      "recall": 0.9722222222222222,
+      "mcc": 0.8809914003910135,
+      "auc": 0.9408602150537634,
+      "ci_low": 0.8805970149253731,
+      "ci_high": 0.9850746268656716,
+      "tn": 28,
+      "fp": 3,
+      "fn": 1,
+      "tp": 35,
+      "train_seconds": 18.161214499996277
+    },
+    "candidate_count": 7
+  },
+  "conformal": {
+    "calibration": {
+      "raw_q": 0.2455860882213856,
+      "served_q": 0.246,
+      "alpha": 0.2,
+      "n": 21,
+      "calibration_size": 21,
+      "evaluation_size": 46,
+      "seed": 1
+    },
+    "evaluation_fold": {
+      "q": 0.246,
+      "n": 46,
+      "committed_n": 45,
+      "abstain_n": 1,
+      "commit_rate": 0.9782608695652174,
+      "abstain_rate": 0.021739130434782608,
+      "committed_accuracy": 0.9555555555555556,
+      "empirical_coverage": 0.9347826086956522,
+      "singleton_correct_rate": 0.9347826086956522,
+      "both_labels_n": 0,
+      "empty_set_n": 1,
+      "prediction_sets": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "evaluation_indices": [
+        37,
+        8,
+        6,
+        33,
+        53,
+        62,
+        24,
+        19,
+        17,
+        15,
+        18,
+        43,
+        30,
+        46,
+        47,
+        44,
+        4,
+        3,
+        55,
+        13,
+        32,
+        10,
+        59,
+        7,
+        21,
+        60,
+        26,
+        56,
+        27,
+        58,
+        57,
+        35,
+        41,
+        39,
+        25,
+        63,
+        2,
+        61,
+        48,
+        50,
+        54,
+        51,
+        9,
+        49,
+        65,
+        42
+      ],
+      "calibration_indices": [
+        29,
+        66,
+        22,
+        23,
+        1,
+        20,
+        38,
+        36,
+        28,
+        16,
+        52,
+        5,
+        45,
+        14,
+        34,
+        11,
+        40,
+        0,
+        64,
+        12,
+        31
+      ]
+    },
+    "full_oof_replay": {
+      "q": 0.246,
+      "n": 67,
+      "committed_n": 65,
+      "abstain_n": 2,
+      "commit_rate": 0.9701492537313433,
+      "abstain_rate": 0.029850746268656716,
+      "committed_accuracy": 0.9384615384615385,
+      "empirical_coverage": 0.9104477611940298,
+      "singleton_correct_rate": 0.9104477611940298,
+      "both_labels_n": 0,
+      "empty_set_n": 2,
+      "prediction_sets": [
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ]
+    }
+  },
+  "ablation": [
+    {
+      "feature_set": "all_4_features",
+      "features": "Company+Issue+Sub-issue+has_public_response",
+      "accuracy": 0.9402985074626866,
+      "f1": 0.9459459459459459,
+      "mcc": 0.8809914003910135,
+      "auc": 0.9408602150537634,
+      "train_seconds": 18.31744039998739,
+      "delta_accuracy": 0.0
+    },
+    {
+      "feature_set": "without_issue",
+      "features": "Company+Sub-issue+has_public_response",
+      "accuracy": 0.9402985074626866,
+      "f1": 0.9459459459459459,
+      "mcc": 0.8809914003910135,
+      "auc": 0.9408602150537634,
+      "train_seconds": 17.365362499986077,
+      "delta_accuracy": 0.0
+    },
+    {
+      "feature_set": "without_sub_issue",
+      "features": "Company+Issue+has_public_response",
+      "accuracy": 0.9104477611940298,
+      "f1": 0.9166666666666666,
+      "mcc": 0.8198924731182796,
+      "auc": 0.9354838709677418,
+      "train_seconds": 17.246981300006155,
+      "delta_accuracy": -0.029851
+    },
+    {
+      "feature_set": "without_company",
+      "features": "Issue+Sub-issue+has_public_response",
+      "accuracy": 0.5373134328358209,
+      "f1": 0.6075949367088608,
+      "mcc": 0.05590868846039352,
+      "auc": 0.5994623655913978,
+      "train_seconds": 16.86705569998594,
+      "delta_accuracy": -0.402985
+    },
+    {
+      "feature_set": "without_has_public_response",
+      "features": "Company+Issue+Sub-issue",
+      "accuracy": 0.9402985074626866,
+      "f1": 0.9459459459459459,
+      "mcc": 0.8809914003910135,
+      "auc": 0.9408602150537633,
+      "train_seconds": 17.46205740000005,
+      "delta_accuracy": 0.0
+    },
+    {
+      "feature_set": "company_only",
+      "features": "Company",
+      "accuracy": 0.8805970149253731,
+      "f1": 0.8974358974358975,
+      "mcc": 0.7695170637159774,
+      "auc": 0.8602150537634409,
+      "train_seconds": 14.611547799984692,
+      "delta_accuracy": -0.059701
+    }
+  ],
+  "bundle_summary": {
+    "model_version": "ccr-gb-v1.0.0",
+    "feature_version": "9188925459098c89",
+    "conformal_threshold": 0.246,
+    "training_rows": 67,
+    "bundle_schema_version": "ccr-bundle-v1"
+  }
+}
