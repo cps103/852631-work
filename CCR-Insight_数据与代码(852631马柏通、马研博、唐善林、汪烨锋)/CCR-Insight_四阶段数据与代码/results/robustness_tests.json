@@ -1,0 +1,158 @@
+{
+  "n_cases": 12,
+  "crashes": 0,
+  "abstain_count": 12,
+  "predict_count": 0,
+  "all_abstain": true,
+  "cases": [
+    {
+      "case": "empty_object",
+      "decision": "ABSTAIN",
+      "error_code": "MISSING_REQUIRED_FIELD",
+      "reason": "MISSING_REQUIRED_FIELD: 缺少必填字段: Company",
+      "label": null,
+      "predictive_set": [
+        0,
+        1
+      ],
+      "unseen_levels": []
+    },
+    {
+      "case": "missing_issue",
+      "decision": "ABSTAIN",
+      "error_code": "MISSING_REQUIRED_FIELD",
+      "reason": "MISSING_REQUIRED_FIELD: 缺少必填字段: Issue",
+      "label": null,
+      "predictive_set": [
+        0,
+        1
+      ],
+      "unseen_levels": []
+    },
+    {
+      "case": "empty_field",
+      "decision": "ABSTAIN",
+      "error_code": "EMPTY_REQUIRED_FIELD",
+      "reason": "EMPTY_REQUIRED_FIELD: 字段 Issue 为空",
+      "label": null,
+      "predictive_set": [
+        0,
+        1
+      ],
+      "unseen_levels": []
+    },
+    {
+      "case": "wrong_type",
+      "decision": "ABSTAIN",
+      "error_code": "INVALID_FIELD_TYPE",
+      "reason": "INVALID_FIELD_TYPE: 字段 Company 必须是字符串",
+      "label": null,
+      "predictive_set": [
+        0,
+        1
+      ],
+      "unseen_levels": []
+    },
+    {
+      "case": "unseen_company",
+      "decision": "ABSTAIN",
+      "error_code": "UNSEEN_CATEGORY",
+      "reason": "unseen_levels: Company=BRAND NEW CREDIT BUREAU",
+      "label": null,
+      "predictive_set": [
+        0,
+        1
+      ],
+      "unseen_levels": [
+        "Company=BRAND NEW CREDIT BUREAU"
+      ]
+    },
+    {
+      "case": "unseen_issue_and_subissue",
+      "decision": "ABSTAIN",
+      "error_code": "UNSEEN_CATEGORY",
+      "reason": "unseen_levels: Issue=brand new issue, Sub-issue=brand new sub",
+      "label": null,
+      "predictive_set": [
+        0,
+        1
+      ],
+      "unseen_levels": [
+        "Issue=brand new issue",
+        "Sub-issue=brand new sub"
+      ]
+    },
+    {
+      "case": "overlong_field",
+      "decision": "ABSTAIN",
+      "error_code": "OVERLONG_FIELD",
+      "reason": "OVERLONG_FIELD: 字段 Issue 超过 160 字符",
+      "label": null,
+      "predictive_set": [
+        0,
+        1
+      ],
+      "unseen_levels": []
+    },
+    {
+      "case": "sql_injection",
+      "decision": "ABSTAIN",
+      "error_code": "SUSPICIOUS_INPUT",
+      "reason": "SUSPICIOUS_INPUT: 字段 Company 含疑似注入内容",
+      "label": null,
+      "predictive_set": [
+        0,
+        1
+      ],
+      "unseen_levels": []
+    },
+    {
+      "case": "script_injection",
+      "decision": "ABSTAIN",
+      "error_code": "SUSPICIOUS_INPUT",
+      "reason": "SUSPICIOUS_INPUT: 字段 Issue 含疑似注入内容",
+      "label": null,
+      "predictive_set": [
+        0,
+        1
+      ],
+      "unseen_levels": []
+    },
+    {
+      "case": "non_dict_record",
+      "decision": "ABSTAIN",
+      "error_code": "INVALID_RECORD_TYPE",
+      "reason": "INVALID_RECORD_TYPE: record 必须是 dict",
+      "label": null,
+      "predictive_set": [
+        0,
+        1
+      ],
+      "unseen_levels": []
+    },
+    {
+      "case": "invalid_optional_flag",
+      "decision": "ABSTAIN",
+      "error_code": "INVALID_OPTIONAL_VALUE",
+      "reason": "INVALID_OPTIONAL_VALUE: has_public_response 只接受 0/1、true/false 或 yes/no",
+      "label": null,
+      "predictive_set": [
+        0,
+        1
+      ],
+      "unseen_levels": []
+    },
+    {
+      "case": "newline_control_char",
+      "decision": "ABSTAIN",
+      "error_code": "CONTROL_CHARACTER",
+      "reason": "CONTROL_CHARACTER: 字段 Sub-issue 含控制字符",
+      "label": null,
+      "predictive_set": [
+        0,
+        1
+      ],
+      "unseen_levels": []
+    }
+  ]
+}

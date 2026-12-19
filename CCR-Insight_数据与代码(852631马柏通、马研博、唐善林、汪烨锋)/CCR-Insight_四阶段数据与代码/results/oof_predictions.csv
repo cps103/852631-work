@@ -1,0 +1,68 @@
+﻿row_id,Company,Issue,Sub-issue,has_public_response,target,proba_relief,predicted_label,decision,label,predictive_set,reason,split
+0,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect information on your report,Account status incorrect,1,1,0.99558,1,PREDICT,1.0,"[0, 1]",single_conforming_set,calibration
+1,Experian Information Solutions Inc.,Incorrect information on your report,Account status incorrect,1,1,0.00196,0,PREDICT,0.0,"[0, 1]",single_conforming_set,calibration
+2,"EQUIFAX, INC.",Incorrect information on your report,Account status incorrect,0,1,0.754414,1,PREDICT,1.0,"[0, 1]",single_conforming_set,evaluation
+3,"EQUIFAX, INC.",Incorrect information on your report,Account information incorrect,0,1,0.978144,1,PREDICT,1.0,"[0, 1]",single_conforming_set,evaluation
+4,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect information on your report,Account information incorrect,1,1,0.9966,1,PREDICT,1.0,"[0, 1]",single_conforming_set,evaluation
+5,Experian Information Solutions Inc.,Incorrect information on your report,Account information incorrect,1,0,0.009966,0,PREDICT,0.0,"[0, 1]",single_conforming_set,calibration
+6,"EQUIFAX, INC.",Improper use of your report,Credit inquiries on your report that you don't recognize,0,0,0.008776,0,PREDICT,0.0,"[0, 1]",single_conforming_set,evaluation
+7,Experian Information Solutions Inc.,Improper use of your report,Credit inquiries on your report that you don't recognize,1,0,0.002154,0,PREDICT,0.0,"[0, 1]",single_conforming_set,evaluation
+8,"EQUIFAX, INC.",Incorrect information on your report,Account status incorrect,0,1,0.754414,1,PREDICT,1.0,"[0, 1]",single_conforming_set,evaluation
+9,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect information on your report,Account status incorrect,1,1,0.99558,1,PREDICT,1.0,"[0, 1]",single_conforming_set,evaluation
+10,Experian Information Solutions Inc.,Incorrect information on your report,Account status incorrect,1,0,0.114885,0,PREDICT,0.0,"[0, 1]",single_conforming_set,evaluation
+11,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect information on your report,Account information incorrect,1,1,0.9966,1,PREDICT,1.0,"[0, 1]",single_conforming_set,calibration
+12,"EQUIFAX, INC.",Incorrect information on your report,Account information incorrect,0,1,0.978144,1,PREDICT,1.0,"[0, 1]",single_conforming_set,calibration
+13,Experian Information Solutions Inc.,Incorrect information on your report,Account information incorrect,1,0,0.009966,0,PREDICT,0.0,"[0, 1]",single_conforming_set,evaluation
+14,"EQUIFAX, INC.",Incorrect information on your report,Account status incorrect,0,1,0.754414,1,PREDICT,1.0,"[0, 1]",single_conforming_set,calibration
+15,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect information on your report,Account status incorrect,1,1,0.99558,1,PREDICT,1.0,"[0, 1]",single_conforming_set,evaluation
+16,Experian Information Solutions Inc.,Incorrect information on your report,Account status incorrect,1,0,0.114885,0,PREDICT,0.0,"[0, 1]",single_conforming_set,calibration
+17,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Improper use of your report,Credit inquiries on your report that you don't recognize,1,1,0.501075,1,ABSTAIN,,"[0, 1]",non_singleton_set,evaluation
+18,Experian Information Solutions Inc.,Improper use of your report,Credit inquiries on your report that you don't recognize,1,0,0.002154,0,PREDICT,0.0,"[0, 1]",single_conforming_set,evaluation
+19,"EQUIFAX, INC.",Improper use of your report,Credit inquiries on your report that you don't recognize,0,0,0.008776,0,PREDICT,0.0,"[0, 1]",single_conforming_set,evaluation
+20,Experian Information Solutions Inc.,Incorrect information on your report,Personal information incorrect,1,0,0.008663,0,PREDICT,0.0,"[0, 1]",single_conforming_set,calibration
+21,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect information on your report,Account status incorrect,1,1,0.99558,1,PREDICT,1.0,"[0, 1]",single_conforming_set,evaluation
+22,"EQUIFAX, INC.",Incorrect information on your report,Account status incorrect,0,1,0.754414,1,PREDICT,1.0,"[0, 1]",single_conforming_set,calibration
+23,Experian Information Solutions Inc.,Incorrect information on your report,Account status incorrect,1,0,0.114885,0,PREDICT,0.0,"[0, 1]",single_conforming_set,calibration
+24,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect information on your report,Account information incorrect,1,1,0.9966,1,PREDICT,1.0,"[0, 1]",single_conforming_set,evaluation
+25,Experian Information Solutions Inc.,Incorrect information on your report,Account information incorrect,1,0,0.009966,0,PREDICT,0.0,"[0, 1]",single_conforming_set,evaluation
+26,"EQUIFAX, INC.",Problem with a company's investigation into an existing problem,Was not notified of investigation status or results,0,1,0.782165,1,PREDICT,1.0,"[0, 1]",single_conforming_set,evaluation
+27,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Problem with a company's investigation into an existing problem,Was not notified of investigation status or results,1,1,0.998477,1,PREDICT,1.0,"[0, 1]",single_conforming_set,evaluation
+28,Experian Information Solutions Inc.,Problem with a company's investigation into an existing problem,Was not notified of investigation status or results,1,0,0.008769,0,PREDICT,0.0,"[0, 1]",single_conforming_set,calibration
+29,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Problem with a company's investigation into an existing problem,Their investigation did not fix an error on your report,1,1,0.998658,1,PREDICT,1.0,"[0, 1]",single_conforming_set,calibration
+30,"EQUIFAX, INC.",Problem with a company's investigation into an existing problem,Their investigation did not fix an error on your report,0,1,0.953449,1,PREDICT,1.0,"[0, 1]",single_conforming_set,evaluation
+31,Experian Information Solutions Inc.,Problem with a company's investigation into an existing problem,Their investigation did not fix an error on your report,1,0,0.008769,0,PREDICT,0.0,"[0, 1]",single_conforming_set,calibration
+32,"EQUIFAX, INC.",Improper use of your report,Credit inquiries on your report that you don't recognize,0,0,0.008776,0,PREDICT,0.0,"[0, 1]",single_conforming_set,evaluation
+33,Experian Information Solutions Inc.,Improper use of your report,Credit inquiries on your report that you don't recognize,1,0,0.002154,0,PREDICT,0.0,"[0, 1]",single_conforming_set,evaluation
+34,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Improper use of your report,Credit inquiries on your report that you don't recognize,1,1,0.501075,1,ABSTAIN,,"[0, 1]",non_singleton_set,calibration
+35,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Problem with a company's investigation into an existing problem,Their investigation did not fix an error on your report,1,1,0.998658,1,PREDICT,1.0,"[0, 1]",single_conforming_set,evaluation
+36,Experian Information Solutions Inc.,Problem with a company's investigation into an existing problem,Their investigation did not fix an error on your report,1,0,0.008769,0,PREDICT,0.0,"[0, 1]",single_conforming_set,calibration
+37,"EQUIFAX, INC.",Problem with a company's investigation into an existing problem,Their investigation did not fix an error on your report,0,1,0.953449,1,PREDICT,1.0,"[0, 1]",single_conforming_set,evaluation
+38,"EQUIFAX, INC.",Problem with a company's investigation into an existing problem,Their investigation did not fix an error on your report,0,1,0.953449,1,PREDICT,1.0,"[0, 1]",single_conforming_set,calibration
+39,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Problem with a company's investigation into an existing problem,Their investigation did not fix an error on your report,1,1,0.998658,1,PREDICT,1.0,"[0, 1]",single_conforming_set,evaluation
+40,Experian Information Solutions Inc.,Problem with a company's investigation into an existing problem,Their investigation did not fix an error on your report,1,0,0.008769,0,PREDICT,0.0,"[0, 1]",single_conforming_set,calibration
+41,"EQUIFAX, INC.",Improper use of your report,Credit inquiries on your report that you don't recognize,0,0,0.008776,0,PREDICT,0.0,"[0, 1]",single_conforming_set,evaluation
+42,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Improper use of your report,Credit inquiries on your report that you don't recognize,1,0,0.993991,1,PREDICT,1.0,"[0, 1]",single_conforming_set,evaluation
+43,Experian Information Solutions Inc.,Improper use of your report,Credit inquiries on your report that you don't recognize,1,0,0.002154,0,PREDICT,0.0,"[0, 1]",single_conforming_set,evaluation
+44,"EQUIFAX, INC.",Incorrect information on your report,Account status incorrect,0,0,0.873608,1,PREDICT,1.0,"[0, 1]",single_conforming_set,evaluation
+45,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect information on your report,Account status incorrect,1,1,0.99558,1,PREDICT,1.0,"[0, 1]",single_conforming_set,calibration
+46,Experian Information Solutions Inc.,Incorrect information on your report,Account status incorrect,1,0,0.114885,0,PREDICT,0.0,"[0, 1]",single_conforming_set,evaluation
+47,Experian Information Solutions Inc.,Incorrect information on your report,Personal information incorrect,1,0,0.008663,0,PREDICT,0.0,"[0, 1]",single_conforming_set,evaluation
+48,"EQUIFAX, INC.",Problem with a company's investigation into an existing problem,Their investigation did not fix an error on your report,0,1,0.9792,1,PREDICT,1.0,"[0, 1]",single_conforming_set,evaluation
+49,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Problem with a company's investigation into an existing problem,Their investigation did not fix an error on your report,1,1,0.998658,1,PREDICT,1.0,"[0, 1]",single_conforming_set,evaluation
+50,Experian Information Solutions Inc.,Problem with a company's investigation into an existing problem,Their investigation did not fix an error on your report,1,0,0.008769,0,PREDICT,0.0,"[0, 1]",single_conforming_set,evaluation
+51,"EQUIFAX, INC.",Incorrect information on your report,Account information incorrect,0,1,0.978144,1,PREDICT,1.0,"[0, 1]",single_conforming_set,evaluation
+52,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect information on your report,Account information incorrect,1,1,0.9966,1,PREDICT,1.0,"[0, 1]",single_conforming_set,calibration
+53,Experian Information Solutions Inc.,Incorrect information on your report,Account information incorrect,1,0,0.009966,0,PREDICT,0.0,"[0, 1]",single_conforming_set,evaluation
+54,Experian Information Solutions Inc.,Incorrect information on your report,Personal information incorrect,1,0,0.008663,0,PREDICT,0.0,"[0, 1]",single_conforming_set,evaluation
+55,"EQUIFAX, INC.",Incorrect information on your report,Account status incorrect,0,1,0.754414,1,PREDICT,1.0,"[0, 1]",single_conforming_set,evaluation
+56,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect information on your report,Account status incorrect,1,1,0.99558,1,PREDICT,1.0,"[0, 1]",single_conforming_set,evaluation
+57,Experian Information Solutions Inc.,Incorrect information on your report,Account status incorrect,1,0,0.114885,0,PREDICT,0.0,"[0, 1]",single_conforming_set,evaluation
+58,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect information on your report,Account status incorrect,1,1,0.99558,1,PREDICT,1.0,"[0, 1]",single_conforming_set,evaluation
+59,Experian Information Solutions Inc.,Incorrect information on your report,Account status incorrect,1,0,0.114885,0,PREDICT,0.0,"[0, 1]",single_conforming_set,evaluation
+60,"EQUIFAX, INC.",Incorrect information on your report,Account status incorrect,0,1,0.754414,1,PREDICT,1.0,"[0, 1]",single_conforming_set,evaluation
+61,"EQUIFAX, INC.",Incorrect information on your report,Account information incorrect,0,1,0.978144,1,PREDICT,1.0,"[0, 1]",single_conforming_set,evaluation
+62,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect information on your report,Account information incorrect,1,1,0.9966,1,PREDICT,1.0,"[0, 1]",single_conforming_set,evaluation
+63,Experian Information Solutions Inc.,Incorrect information on your report,Account information incorrect,1,0,0.009966,0,PREDICT,0.0,"[0, 1]",single_conforming_set,evaluation
+64,Experian Information Solutions Inc.,Incorrect information on your report,Account status incorrect,1,0,0.114885,0,PREDICT,0.0,"[0, 1]",single_conforming_set,calibration
+65,"TRANSUNION INTERMEDIATE HOLDINGS, INC.",Incorrect information on your report,Account status incorrect,1,1,0.99558,1,PREDICT,1.0,"[0, 1]",single_conforming_set,evaluation
+66,"EQUIFAX, INC.",Incorrect information on your report,Account status incorrect,0,0,0.873608,1,PREDICT,1.0,"[0, 1]",single_conforming_set,calibration

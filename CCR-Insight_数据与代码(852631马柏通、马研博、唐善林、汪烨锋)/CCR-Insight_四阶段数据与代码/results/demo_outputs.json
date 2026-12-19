@@ -1,0 +1,107 @@
+{
+  "success": {
+    "input": {
+      "Company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+      "Issue": "Problem with a company's investigation into an existing problem",
+      "Sub-issue": "Their investigation did not fix an error on your report",
+      "has_public_response": 1
+    },
+    "output": {
+      "request_id": "demo-success",
+      "decision": "PREDICT",
+      "label": 1,
+      "label_name": "Closed with non-monetary relief",
+      "probability": 0.998236,
+      "predictive_set": [
+        1
+      ],
+      "reason": "single_conforming_set",
+      "error_code": null,
+      "defaults_used": [],
+      "unseen_levels": [],
+      "model_name": "Gradient Boosting",
+      "model_version": "ccr-gb-v1.0.0",
+      "feature_version": "9188925459098c89"
+    }
+  },
+  "uncertain": {
+    "input": {
+      "Company": "TRANSUNION INTERMEDIATE HOLDINGS, INC.",
+      "Issue": "Improper use of your report",
+      "Sub-issue": "Credit inquiries on your report that you don't recognize",
+      "has_public_response": 1
+    },
+    "output": {
+      "request_id": "demo-uncertain",
+      "decision": "ABSTAIN",
+      "label": null,
+      "label_name": null,
+      "probability": 0.667183,
+      "predictive_set": [
+        0,
+        1
+      ],
+      "reason": "model_uncertain: no label meets conformal threshold",
+      "error_code": "NON_SINGLETON_SET",
+      "defaults_used": [],
+      "unseen_levels": [],
+      "model_name": "Gradient Boosting",
+      "model_version": "ccr-gb-v1.0.0",
+      "feature_version": "9188925459098c89"
+    }
+  },
+  "unseen_category": {
+    "input": {
+      "Company": "brand new",
+      "Issue": "brand new",
+      "Sub-issue": "brand new",
+      "has_public_response": 0
+    },
+    "output": {
+      "request_id": "demo-unseen",
+      "decision": "ABSTAIN",
+      "label": null,
+      "label_name": null,
+      "probability": null,
+      "predictive_set": [
+        0,
+        1
+      ],
+      "reason": "unseen_levels: Company=brand new, Issue=brand new, Sub-issue=brand new",
+      "error_code": "UNSEEN_CATEGORY",
+      "defaults_used": [],
+      "unseen_levels": [
+        "Company=brand new",
+        "Issue=brand new",
+        "Sub-issue=brand new"
+      ],
+      "model_name": "Gradient Boosting",
+      "model_version": "ccr-gb-v1.0.0",
+      "feature_version": "9188925459098c89"
+    }
+  },
+  "missing_field": {
+    "input": {
+      "Company": "EQUIFAX, INC.",
+      "Sub-issue": "Account status incorrect"
+    },
+    "output": {
+      "request_id": "demo-missing",
+      "decision": "ABSTAIN",
+      "label": null,
+      "label_name": null,
+      "probability": null,
+      "predictive_set": [
+        0,
+        1
+      ],
+      "reason": "MISSING_REQUIRED_FIELD: 缺少必填字段: Issue",
+      "error_code": "MISSING_REQUIRED_FIELD",
+      "defaults_used": [],
+      "unseen_levels": [],
+      "model_name": "Gradient Boosting",
+      "model_version": "ccr-gb-v1.0.0",
+      "feature_version": "9188925459098c89"
+    }
+  }
+}
